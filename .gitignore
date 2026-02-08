@@ -1,0 +1,6 @@
+.venv/
+instance/
+app/__pycache__/
+API collection/
+notebook.ipynb
+README.md
